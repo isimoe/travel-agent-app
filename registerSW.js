@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/travel-agent-app/sw.js', { scope: '/travel-agent-app/' })})}
